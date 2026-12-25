@@ -46,6 +46,8 @@ statements, and UI copy. It does not touch code, commands, URLs, or file paths.
 - **Eliminates widows and orphans** by gluing the last two words of every heading,
   button, and list item, and by rewriting any paragraph that leaves a single word alone
   on its last line.
+- **Sets drop caps properly**: at least two full lines run under the initial, in every
+  language version and at every screen width.
 - **Fixes glyphs**: «ёлочки» in Russian, curly quotes in English, `…` instead of `...`,
   `–` for ranges, `×` for dimensions, `’` for apostrophes.
 - **Strips AI slop at sentence level** (§7): the vocabulary (`delve`, `tapestry`,
