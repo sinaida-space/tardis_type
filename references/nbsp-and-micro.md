@@ -96,6 +96,15 @@ Definitions, so the fix is the right one:
   words with nbsp, always, without checking. These are short and high-visibility, and a
   one-word second line in a heading is the most visible typographic failure there is.
 
+### 3.1a Drop caps
+
+- At least **two full lines** run under a drop cap. One short line left below the initial
+  reads as an orphan; a paragraph that stops level with the initial looks cut off.
+- Count the initial's depth (usually 2 or 3 lines): the paragraph needs that many lines
+  beside it plus two below. If it is too short, narrow the measure, reduce the depth,
+  rewrite the paragraph or drop the initial.
+- Check every language version and breakpoint: line breaks differ in each.
+
 ### 3.2–3.3 CSS and document output
 
 See `references/output-formats.md` §3.2–3.3 when the target is a web page, .docx, .pptx or PDF.
