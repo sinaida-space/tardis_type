@@ -121,7 +121,7 @@ and en&nbsp;dashes stay here: a typeset text is not a&nbsp;typewritten one.
 
 Made by [Sinaida&nbsp;Krivchenko](https://sinaida.eu), a new media artist working in&nbsp;interactive projections, TouchDesigner, and generative web pieces.
 
-Instagram: [@sin.ai.da](https://www.instagram.com/sin.ai.da/)
+Instagram: [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 Website: [sinaida.eu](https://sinaida.eu)
 
 This repo is a production mirror.
